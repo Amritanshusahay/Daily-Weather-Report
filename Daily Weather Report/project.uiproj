@@ -1,0 +1,6 @@
+{
+  "Name": "Daily Weather Report",
+  "ProjectType": "Process",
+  "Description": "A bot that get today's weather for your city and email it to yourself.",
+  "MainFile": "Main.xaml"
+}
